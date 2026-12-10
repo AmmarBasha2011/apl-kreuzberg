@@ -3,7 +3,7 @@
  "package": "kreuzberg",
  "version": "1.0.0",
  "title": "مكتبة kreuzberg للغة APL",
- "description": "مكتبة kreuzberg للغة APL. كلمات عربية للغة APL تلف حزمة kreuzberg.",
+ "description": "استخراج النصوص والبيانات من المستندات بأسماء عربية: صيغ الإخراج والمعالجة بالدفعات.",
  "entry": "kreuzberg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
